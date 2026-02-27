@@ -1,0 +1,26 @@
+{
+  "name": "komik-data",
+  "version": "1.0.0",
+  "main": "index.js",
+  "bin": {
+    "komik": "./index.js"
+  },
+  "scripts": {
+    "seed": "node index.js seed",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "manga",
+    "komik",
+    "cli",
+    "database"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "CLI tool untuk mengelola data manga/komik",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "chalk": "^4.1.2",
+    "commander": "^14.0.3"
+  }
+}
